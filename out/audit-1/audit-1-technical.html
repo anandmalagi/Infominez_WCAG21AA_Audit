@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infominez Website accessibility audit: www.miamidade.gov - accessibility report</title>
+<style>
+  :root { --ink:#1d1b16; --paper:#fbfaf6; --rule:#d9d4c7; --crit:#8a1c10; --ser:#b4501a; --mod:#7a6a00; --min:#44566a; --ok:#2d6a3e; }
+  body { font: 16px/1.6 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--paper); max-width:72rem; margin:2rem auto; padding:0 1.25rem; }
+  h1 { font-size:2rem; margin-bottom:.25rem; } h2 { border-bottom:1px solid var(--rule); padding-bottom:.25rem; margin-top:2.5rem; }
+  table { border-collapse:collapse; width:100%; margin:.75rem 0 1.5rem; font-size:.92rem; }
+  th, td { border-bottom:1px solid var(--rule); padding:.4rem .5rem; text-align:left; vertical-align:top; }
+  caption { text-align:left; font-style:italic; padding-bottom:.3rem; }
+  code { font: .85em ui-monospace, Menlo, Consolas, monospace; overflow-wrap:anywhere; }
+  .snip { display:inline-block; max-width:100%; white-space:pre-wrap; color:#4a463d; }
+  .meta { color:#4a463d; } .finding { margin-bottom:2rem; }
+  .impact { font: .8rem system-ui, sans-serif; text-transform:none; padding:.1rem .45rem; border-radius:3px; color:#fff; }
+  .impact-critical{background:var(--crit)} .impact-serious{background:var(--ser)} .impact-moderate{background:var(--mod)} .impact-minor{background:var(--min)}
+  .st-fail{color:var(--crit);font-weight:bold} .st-review{color:var(--mod)} .st-clean{color:var(--ok)} .st-manual{color:#4a463d;font-style:italic}
+  .counts { display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0; } .counts div { border:1px solid var(--rule); padding:.6rem .9rem; min-width:8rem; }
+  .counts strong { display:block; font-size:1.5rem; }
+  .limits { border-left:4px solid var(--mod); padding:.5rem 1rem; background:#f4f1e6; }
+  a:focus-visible, summary:focus-visible { outline:3px solid #1f5fbf; outline-offset:2px; }
+</style></head>
+<body>
+<header>
+  <p class="meta">Automated WCAG 2.1 AA scan &middot; www.miamidade.gov</p>
+  <h1>Infominez Website accessibility audit: www.miamidade.gov</h1>
+  <p class="meta">Base URL: <a href="https://www.miamidade.gov">https://www.miamidade.gov</a><br>
+  Generated 2026-12-23T09:01:02.588Z &middot; Engine playwright playwright 161.0.8219.4 &middot; axe-core 4.14.1</p>
+</header>
+
+<p class="limits"><strong>Scope and limits.</strong> This report covers automated checks on 75 HTML page(s) found by crawling from the base URL.
+Automated tools detect only part of WCAG 2.1 AA. Criteria marked "Manual testing required" have not been verified, and a "No automated failures" result is not a conformance statement.
+Conformance requires manual keyboard, screen reader and zoom testing, plus review of PDFs, documents and media. This report is not legal advice.</p>
+
+<h2>Summary</h2>
+<div class="counts" role="list">
+  <div role="listitem"><strong>80</strong>critical elements</div>
+  <div role="listitem"><strong>3</strong>serious elements</div>
+  <div role="listitem"><strong>0</strong>moderate elements</div>
+  <div role="listitem"><strong>0</strong>minor elements</div>
+  <div role="listitem"><strong>2</strong>criteria failing</div>
+  <div role="listitem"><strong>1</strong>criteria to review</div>
+  <div role="listitem"><strong>28</strong>criteria manual only</div>
+  <div role="listitem"><strong>0</strong>fixed since earlier run</div>
+</div>
+
+<h2>Success criteria (WCAG 2.1 Level A and AA)</h2>
+<table><thead><tr><th scope="col">SC</th><th scope="col">Name</th><th scope="col">Level</th><th scope="col">Automated result</th><th scope="col">Rules</th></tr></thead>
+<tbody><tr>
+      <td>1.1.1</td><td>Non-text Content</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.2.1</td><td>Audio-only and Video-only (Prerecorded)</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.2.2</td><td>Captions (Prerecorded)</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.2.3</td><td>Audio Description or Media Alternative (Prerecorded)</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.2.4</td><td>Captions (Live)</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.2.5</td><td>Audio Description (Prerecorded)</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.3.1</td><td>Info and Relationships</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.3.2</td><td>Meaningful Sequence</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.3.3</td><td>Sensory Characteristics</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.3.4</td><td>Orientation</td><td>AA</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.3.5</td><td>Identify Input Purpose</td><td>AA</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.1</td><td>Use of Color</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.2</td><td>Audio Control</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.3</td><td>Contrast (Minimum)</td><td>AA</td>
+      <td class="st st-review">Needs review</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.4</td><td>Resize Text</td><td>AA</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.5</td><td>Images of Text</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.10</td><td>Reflow</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.11</td><td>Non-text Contrast</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.12</td><td>Text Spacing</td><td>AA</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>1.4.13</td><td>Content on Hover or Focus</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.1.1</td><td>Keyboard</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.1.2</td><td>No Keyboard Trap</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.1.4</td><td>Character Key Shortcuts</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.2.1</td><td>Timing Adjustable</td><td>A</td>
+      <td class="st st-fail">Fails</td>
+      <td><code>meta-refresh</code></td></tr>
+<tr>
+      <td>2.2.2</td><td>Pause, Stop, Hide</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.3.1</td><td>Three Flashes or Below Threshold</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.1</td><td>Bypass Blocks</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.2</td><td>Page Titled</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.3</td><td>Focus Order</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.4</td><td>Link Purpose (In Context)</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.5</td><td>Multiple Ways</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.6</td><td>Headings and Labels</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.4.7</td><td>Focus Visible</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.5.1</td><td>Pointer Gestures</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.5.2</td><td>Pointer Cancellation</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.5.3</td><td>Label in Name</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>2.5.4</td><td>Motion Actuation</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.1.1</td><td>Language of Page</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.1.2</td><td>Language of Parts</td><td>AA</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.2.1</td><td>On Focus</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.2.2</td><td>On Input</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.2.3</td><td>Consistent Navigation</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.2.4</td><td>Consistent Identification</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.3.1</td><td>Error Identification</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.3.2</td><td>Labels or Instructions</td><td>A</td>
+      <td class="st st-clean">No automated failures</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.3.3</td><td>Error Suggestion</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>3.3.4</td><td>Error Prevention (Legal, Financial, Data)</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>4.1.1</td><td>Parsing</td><td>A</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr>
+<tr>
+      <td>4.1.2</td><td>Name, Role, Value</td><td>A</td>
+      <td class="st st-fail">Fails</td>
+      <td><code>aria-allowed-attr</code> <code>button-name</code> <code>aria-prohibited-attr</code></td></tr>
+<tr>
+      <td>4.1.3</td><td>Status Messages</td><td>AA</td>
+      <td class="st st-manual">Manual testing required</td>
+      <td>&mdash;</td></tr></tbody></table>
+
+<h2>Violations</h2>
+
+    <section class="finding" aria-labelledby="f0">
+      <h3 id="f0"><span class="impact impact-critical">critical</span> Delayed refresh under 20 hours must not be used <code>meta-refresh</code></h3>
+      <p>Ensure &lt;meta http-equiv=&quot;refresh&quot;&gt; is not used for delayed refresh <a href="https://dequeuniversity.com/rules/axe/4.14/meta-refresh?application=playwright">Guidance</a></p>
+      <p>WCAG: 2.2.1 &middot; 74 element(s) on 74 page(s)</p>
+      <table><caption>Affected elements (first 50 shown)</caption>
+        <thead><tr><th scope="col">Page</th><th scope="col">Element</th><th scope="col">Problem</th></tr></thead>
+        <tbody><tr><td><a href="https://www.miamidade.gov/global/311/home.page">https://www.miamidade.gov/global/311/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/webcasting/home.page">https://www.miamidade.gov/global/webcasting/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/calendar/global.page">https://www.miamidade.gov/global/calendar/global.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/page-translation.page">https://www.miamidade.gov/global/page-translation.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/login.page">https://www.miamidade.gov/global/login.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/self-service.page">https://www.miamidade.gov/global/self-service.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/logout.page">https://www.miamidade.gov/global/logout.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page">https://www.miamidade.gov/global/navigation/service-index.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/online-services.page">https://www.miamidade.gov/global/navigation/online-services.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189">https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/humanresources/jobs/home.page">https://www.miamidade.gov/global/humanresources/jobs/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906">https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/transportation/transit-pass.page">https://www.miamidade.gov/global/transportation/transit-pass.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/water/my-account.page">https://www.miamidade.gov/global/water/my-account.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/news-index.page">https://www.miamidade.gov/global/navigation/news-index.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308">https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/mobile-applications.page">https://www.miamidade.gov/global/mobile-applications.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/prindex.page">https://www.miamidade.gov/global/navigation/prindex.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/legal-ad-index.page">https://www.miamidade.gov/global/navigation/legal-ad-index.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/social-media.page">https://www.miamidade.gov/global/social-media.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-elected.page">https://www.miamidade.gov/global/navigation/agency-directory-elected.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/government/mayor/home.page">https://www.miamidade.gov/global/government/mayor/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/government/commission/home.page">https://www.miamidade.gov/global/government/commission/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/constitutional-offices.page">https://www.miamidade.gov/global/navigation/constitutional-offices.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory.page">https://www.miamidade.gov/global/navigation/agency-directory.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-departments.page">https://www.miamidade.gov/global/navigation/agency-directory-departments.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-offices.page">https://www.miamidade.gov/global/navigation/agency-directory-offices.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-boards.page">https://www.miamidade.gov/global/navigation/agency-directory-boards.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-trusts.page">https://www.miamidade.gov/global/navigation/agency-directory-trusts.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/government/transparency/home.page">https://www.miamidade.gov/global/government/transparency/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/navigation/audit-index.page">https://www.miamidade.gov/global/navigation/audit-index.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/management/budget/home.page">https://www.miamidade.gov/global/management/budget/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/webcasting/virtual-meeting.page">https://www.miamidade.gov/global/webcasting/virtual-meeting.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/govaction/home.asp">https://www.miamidade.gov/govaction/home.asp</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/publicrecords/search.page">https://www.miamidade.gov/global/publicrecords/search.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/humanresources/benefits/home.page">https://www.miamidade.gov/global/humanresources/benefits/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/humanresources/fair-employment/home.page">https://www.miamidade.gov/global/humanresources/fair-employment/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/humanresources/labor-relations/home.page">https://www.miamidade.gov/global/humanresources/labor-relations/home.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr><tr><td><a href="https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page">https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page</a></td>
+          <td><code>meta[http-equiv=&quot;refresh&quot;]</code><br><code class="snip">&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;</code></td>
+          <td>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)</td></tr></tbody></table>
+    </section>
+
+    <section class="finding" aria-labelledby="f1">
+      <h3 id="f1"><span class="impact impact-critical">critical</span> Elements must only use supported ARIA attributes <code>aria-allowed-attr</code></h3>
+      <p>Ensure an element&#39;s role supports its ARIA attributes <a href="https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright">Guidance</a></p>
+      <p>WCAG: 4.1.2 &middot; 3 element(s) on 1 page(s)</p>
+      <table><caption>Affected elements (first 50 shown)</caption>
+        <thead><tr><th scope="col">Page</th><th scope="col">Element</th><th scope="col">Problem</th></tr></thead>
+        <tbody><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(1) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoVideoTitle</code><br><code class="snip">&lt;a class=&quot;ytmVideoInfoVideoTitle&quot; aria-level=&quot;2&quot; href=&quot;https://www.youtube.com/watch?v=JV9T3PuzJIM&quot;&gt;&lt;span class=&quot;ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap&quot; style=&quot;&quot;&gt;#OurCounty News – Miami Selected as Host City for 2028 NBA All-Star Weekend&lt;/span&gt;&lt;/a&gt;</code></td>
+          <td>Fix all of the following:
+  ARIA attribute is not allowed: aria-level=&quot;2&quot;</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(2) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoVideoTitle</code><br><code class="snip">&lt;a class=&quot;ytmVideoInfoVideoTitle&quot; aria-level=&quot;2&quot; href=&quot;https://www.youtube.com/watch?v=S_IB7xreisE&quot;&gt;&lt;span class=&quot;ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap&quot; style=&quot;&quot;&gt;#OurCounty News - Miami-Dade Cuts Ribbon On Historic South Dade Transit Operations Center&lt;/span&gt;&lt;/a&gt;</code></td>
+          <td>Fix all of the following:
+  ARIA attribute is not allowed: aria-level=&quot;2&quot;</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(3) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoVideoTitle</code><br><code class="snip">&lt;a class=&quot;ytmVideoInfoVideoTitle&quot; aria-level=&quot;2&quot; href=&quot;https://www.youtube.com/watch?v=A_wayFdHOjo&quot;&gt;&lt;span class=&quot;ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap&quot; style=&quot;&quot;&gt;#OurCounty News – North Dade Regional Library Renamed After Congresswoman Frederica Wilson&lt;/span&gt;&lt;/a&gt;</code></td>
+          <td>Fix all of the following:
+  ARIA attribute is not allowed: aria-level=&quot;2&quot;</td></tr></tbody></table>
+    </section>
+
+    <section class="finding" aria-labelledby="f2">
+      <h3 id="f2"><span class="impact impact-critical">critical</span> Buttons must have discernible text <code>button-name</code></h3>
+      <p>Ensure buttons have discernible text <a href="https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright">Guidance</a></p>
+      <p>WCAG: 4.1.2 &middot; 3 element(s) on 1 page(s)</p>
+      <table><caption>Affected elements (first 50 shown)</caption>
+        <thead><tr><th scope="col">Page</th><th scope="col">Element</th><th scope="col">Problem</th></tr></thead>
+        <tbody><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(1) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoChannelAvatar</code><br><code class="snip">&lt;button class=&quot;ytmVideoInfoLink ytmVideoInfoChannelAvatar&quot;&gt;&lt;img class=&quot;ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill&quot; alt=&quot;thumbnail-image&quot; style=&quot;background-color: transparent;&quot;&gt;&lt;/button&gt;</code></td>
+          <td>Fix any of the following:
+  Element does not have inner text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element does not have an implicit (wrapped) &lt;label&gt;
+  Element does not have an explicit &lt;label&gt;
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(2) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoChannelAvatar</code><br><code class="snip">&lt;button class=&quot;ytmVideoInfoLink ytmVideoInfoChannelAvatar&quot;&gt;&lt;img class=&quot;ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill&quot; alt=&quot;thumbnail-image&quot; style=&quot;background-color: transparent;&quot;&gt;&lt;/button&gt;</code></td>
+          <td>Fix any of the following:
+  Element does not have inner text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element does not have an implicit (wrapped) &lt;label&gt;
+  Element does not have an explicit &lt;label&gt;
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(3) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] .ytmVideoInfoChannelAvatar</code><br><code class="snip">&lt;button class=&quot;ytmVideoInfoLink ytmVideoInfoChannelAvatar&quot;&gt;&lt;img class=&quot;ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill&quot; alt=&quot;thumbnail-image&quot; style=&quot;background-color: transparent;&quot;&gt;&lt;/button&gt;</code></td>
+          <td>Fix any of the following:
+  Element does not have inner text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element does not have an implicit (wrapped) &lt;label&gt;
+  Element does not have an explicit &lt;label&gt;
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</td></tr></tbody></table>
+    </section>
+
+    <section class="finding" aria-labelledby="f3">
+      <h3 id="f3"><span class="impact impact-serious">serious</span> Elements must only use permitted ARIA attributes <code>aria-prohibited-attr</code></h3>
+      <p>Ensure ARIA attributes are not prohibited for an element&#39;s role <a href="https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright">Guidance</a></p>
+      <p>WCAG: 4.1.2 &middot; 3 element(s) on 1 page(s)</p>
+      <table><caption>Affected elements (first 50 shown)</caption>
+        <thead><tr><th scope="col">Page</th><th scope="col">Element</th><th scope="col">Problem</th></tr></thead>
+        <tbody><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(1) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] #movie_player</code><br><code class="snip">&lt;div class=&quot;html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode&quot; tabindex=&quot;&quot; id=&quot;movie_player&quot; data-version=&quot;/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js&quot; aria-label=&quot;YouTube Video Player&quot;&gt;</code></td>
+          <td>Fix all of the following:
+  aria-label attribute cannot be used on &quot;div&quot; elements with no valid role attribute.</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(2) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] #movie_player</code><br><code class="snip">&lt;div class=&quot;html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode&quot; tabindex=&quot;&quot; id=&quot;movie_player&quot; data-version=&quot;/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js&quot; aria-label=&quot;YouTube Video Player&quot;&gt;</code></td>
+          <td>Fix all of the following:
+  aria-label attribute cannot be used on &quot;div&quot; elements with no valid role attribute.</td></tr><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td>
+          <td><code>.content__item:nth-child(3) &gt; .content__item__description &gt; .content__item__youtube.video-container &gt; .content__item__video[allowfullscreen=&quot;allowfullscreen&quot;] #movie_player</code><br><code class="snip">&lt;div class=&quot;html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode&quot; tabindex=&quot;&quot; id=&quot;movie_player&quot; data-version=&quot;/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js&quot; aria-label=&quot;YouTube Video Player&quot;&gt;</code></td>
+          <td>Fix all of the following:
+  aria-label attribute cannot be used on &quot;div&quot; elements with no valid role attribute.</td></tr></tbody></table>
+    </section>
+
+<h2>Needs review (incomplete)</h2>
+<p>axe could not decide these automatically. A tester must check them.</p>
+<ul><li><code>color-contrast</code> Elements must meet minimum color contrast ratio thresholds (2 element(s)) &middot; WCAG 1.4.3</li></ul>
+
+<h2>Pages</h2>
+<table><thead><tr><th scope="col">URL</th><th scope="col">HTTP</th><th scope="col">Result</th><th scope="col">Open violations (critical / serious / moderate / minor)</th></tr></thead><tbody><tr><td><a href="https://www.miamidade.gov/global/home.page">https://www.miamidade.gov/global/home.page</a></td><td>200</td>
+      <td>Scanned</td>
+      <td>6 / 3 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/311/home.page">https://www.miamidade.gov/global/311/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/calendar/global.page">https://www.miamidade.gov/global/calendar/global.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/disclaimer/about-miami-dade-county.page">https://www.miamidade.gov/global/disclaimer/about-miami-dade-county.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/disclaimer/ada-notice.page">https://www.miamidade.gov/global/disclaimer/ada-notice.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/disclaimer/disclaimer.page">https://www.miamidade.gov/global/disclaimer/disclaimer.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/disclaimer/privacy-and-security.page">https://www.miamidade.gov/global/disclaimer/privacy-and-security.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district01/home.page">https://www.miamidade.gov/global/government/commission/district01/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district02/home.page">https://www.miamidade.gov/global/government/commission/district02/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district03/home.page">https://www.miamidade.gov/global/government/commission/district03/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district04/home.page">https://www.miamidade.gov/global/government/commission/district04/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district05/home.page">https://www.miamidade.gov/global/government/commission/district05/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district06/home.page">https://www.miamidade.gov/global/government/commission/district06/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district07/home.page">https://www.miamidade.gov/global/government/commission/district07/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district08/home.page">https://www.miamidade.gov/global/government/commission/district08/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district09/home.page">https://www.miamidade.gov/global/government/commission/district09/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district10/home.page">https://www.miamidade.gov/global/government/commission/district10/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district11/home.page">https://www.miamidade.gov/global/government/commission/district11/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district12/home.page">https://www.miamidade.gov/global/government/commission/district12/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/district13/home.page">https://www.miamidade.gov/global/government/commission/district13/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/commission/home.page">https://www.miamidade.gov/global/government/commission/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/mayor/home.page">https://www.miamidade.gov/global/government/mayor/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/government/transparency/home.page">https://www.miamidade.gov/global/government/transparency/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/benefits/home.page">https://www.miamidade.gov/global/humanresources/benefits/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page">https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/fair-employment/home.page">https://www.miamidade.gov/global/humanresources/fair-employment/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/jobs/home.page">https://www.miamidade.gov/global/humanresources/jobs/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/labor-relations/home.page">https://www.miamidade.gov/global/humanresources/labor-relations/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/humanresources/training/home.page">https://www.miamidade.gov/global/humanresources/training/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/initiatives/home.page">https://www.miamidade.gov/global/initiatives/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/login.page">https://www.miamidade.gov/global/login.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/logout.page">https://www.miamidade.gov/global/logout.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/management/budget/home.page">https://www.miamidade.gov/global/management/budget/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/mobile-applications.page">https://www.miamidade.gov/global/mobile-applications.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-boards.page">https://www.miamidade.gov/global/navigation/agency-directory-boards.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-departments.page">https://www.miamidade.gov/global/navigation/agency-directory-departments.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-elected.page">https://www.miamidade.gov/global/navigation/agency-directory-elected.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-offices.page">https://www.miamidade.gov/global/navigation/agency-directory-offices.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory-trusts.page">https://www.miamidade.gov/global/navigation/agency-directory-trusts.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/agency-directory.page">https://www.miamidade.gov/global/navigation/agency-directory.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/audit-index.page">https://www.miamidade.gov/global/navigation/audit-index.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/constitutional-offices.page">https://www.miamidade.gov/global/navigation/constitutional-offices.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/legal-ad-index.page">https://www.miamidade.gov/global/navigation/legal-ad-index.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/news-index.page">https://www.miamidade.gov/global/navigation/news-index.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/online-services.page">https://www.miamidade.gov/global/navigation/online-services.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/prindex.page">https://www.miamidade.gov/global/navigation/prindex.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page">https://www.miamidade.gov/global/navigation/service-index.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation">https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403">https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/news-item.page?Mduid_news=news1735940515682471">https://www.miamidade.gov/global/news-item.page?Mduid_news=news1735940515682471</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/news-item.page?Mduid_news=news1784127710112912">https://www.miamidade.gov/global/news-item.page?Mduid_news=news1784127710112912</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/news-item.page?Mduid_news=news1796766543179478">https://www.miamidade.gov/global/news-item.page?Mduid_news=news1796766543179478</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/page-translation.page">https://www.miamidade.gov/global/page-translation.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/publicrecords/search.page">https://www.miamidade.gov/global/publicrecords/search.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/rss-news.page">https://www.miamidade.gov/global/rss-news.page</a></td><td>200</td>
+      <td>Scanned</td>
+      <td>0 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/self-service.page">https://www.miamidade.gov/global/self-service.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189">https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906">https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308">https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/social-media.page">https://www.miamidade.gov/global/social-media.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/transportation/transit-pass.page">https://www.miamidade.gov/global/transportation/transit-pass.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/water/my-account.page">https://www.miamidade.gov/global/water/my-account.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/webcasting/home.page">https://www.miamidade.gov/global/webcasting/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/global/webcasting/virtual-meeting.page">https://www.miamidade.gov/global/webcasting/virtual-meeting.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/govaction/home.asp">https://www.miamidade.gov/govaction/home.asp</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr>
+<tr><td><a href="https://www.miamidade.gov/initiative/weather-ready/home.page">https://www.miamidade.gov/initiative/weather-ready/home.page</a></td><td>403</td>
+      <td>Scanned</td>
+      <td>1 / 0 / 0 / 0</td></tr></tbody></table>
+
+<h2>Documents and media found (not yet audited)</h2>
+<table><thead><tr><th scope="col">URL</th><th scope="col">Type</th><th scope="col">Status</th><th scope="col">Linked from</th></tr></thead><tbody><tr><td colspan="4">None found.</td></tr></tbody></table>
+</body></html>

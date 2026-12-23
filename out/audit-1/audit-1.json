@@ -1,0 +1,2339 @@
+{
+  "generatedAt": "2026-12-23T09:01:02.596Z",
+  "audit": {
+    "id": 1,
+    "title": "Infominez Website accessibility audit: www.miamidade.gov",
+    "status": "completed",
+    "standard": "WCAG 2.1 AA",
+    "project": "www.miamidade.gov",
+    "baseUrl": "https://www.miamidade.gov",
+    "startedAt": "2026-12-23T08:50:53.070Z",
+    "completedAt": "2026-12-23T09:01:00.874Z"
+  },
+  "scan": {
+    "engine": "playwright",
+    "engineVersion": "playwright 161.0.8219.4",
+    "axeVersion": "4.14.1",
+    "pagesScanned": 75,
+    "pagesFailed": 0,
+    "config": {
+      "engine": "playwright",
+      "maxPages": 100,
+      "maxDepth": 2,
+      "delayMs": 500,
+      "allowPrivate": false,
+      "respectRobots": true,
+      "bestPractices": false,
+      "scanDocuments": true,
+      "maxDocs": 50,
+      "maxDocMb": 100,
+      "name": null,
+      "startUrl": "https://www.miamidade.gov/global/home.page"
+    }
+  },
+  "summary": {
+    "impactNodes": {
+      "critical": 80,
+      "serious": 3,
+      "moderate": 0,
+      "minor": 0
+    },
+    "reviewNodes": 2,
+    "reviewCritical": 0,
+    "reviewKinds": 1,
+    "failingRules": 4,
+    "criteriaFailing": 2,
+    "criteriaReview": 1,
+    "criteriaClean": 19,
+    "criteriaManual": 28,
+    "fixedSinceEarlierRuns": 0
+  },
+  "criteria": [
+    {
+      "id": "1.1.1",
+      "name": "Non-text Content",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 7
+    },
+    {
+      "id": "1.2.1",
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.2.2",
+      "name": "Captions (Prerecorded)",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.2.3",
+      "name": "Audio Description or Media Alternative (Prerecorded)",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.2.4",
+      "name": "Captions (Live)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.2.5",
+      "name": "Audio Description (Prerecorded)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.3.1",
+      "name": "Info and Relationships",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 12
+    },
+    {
+      "id": "1.3.2",
+      "name": "Meaningful Sequence",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.3.3",
+      "name": "Sensory Characteristics",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.3.4",
+      "name": "Orientation",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.3.5",
+      "name": "Identify Input Purpose",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.1",
+      "name": "Use of Color",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.2",
+      "name": "Audio Control",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.3",
+      "name": "Contrast (Minimum)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "review",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.4",
+      "name": "Resize Text",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.5",
+      "name": "Images of Text",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.4.10",
+      "name": "Reflow",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.4.11",
+      "name": "Non-text Contrast",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "1.4.12",
+      "name": "Text Spacing",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "1.4.13",
+      "name": "Content on Hover or Focus",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.1.1",
+      "name": "Keyboard",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 3
+    },
+    {
+      "id": "2.1.2",
+      "name": "No Keyboard Trap",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.1.4",
+      "name": "Character Key Shortcuts",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.2.1",
+      "name": "Timing Adjustable",
+      "level": "A",
+      "principle": "Operable",
+      "status": "fail",
+      "rules": [
+        "meta-refresh"
+      ],
+      "automatedRules": 1
+    },
+    {
+      "id": "2.2.2",
+      "name": "Pause, Stop, Hide",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 2
+    },
+    {
+      "id": "2.3.1",
+      "name": "Three Flashes or Below Threshold",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.4.1",
+      "name": "Bypass Blocks",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "2.4.2",
+      "name": "Page Titled",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "2.4.3",
+      "name": "Focus Order",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.4.4",
+      "name": "Link Purpose (In Context)",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 2
+    },
+    {
+      "id": "2.4.5",
+      "name": "Multiple Ways",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.4.6",
+      "name": "Headings and Labels",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.4.7",
+      "name": "Focus Visible",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.5.1",
+      "name": "Pointer Gestures",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.5.2",
+      "name": "Pointer Cancellation",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "2.5.3",
+      "name": "Label in Name",
+      "level": "A",
+      "principle": "Operable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "2.5.4",
+      "name": "Motion Actuation",
+      "level": "A",
+      "principle": "Operable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.1.1",
+      "name": "Language of Page",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 3
+    },
+    {
+      "id": "3.1.2",
+      "name": "Language of Parts",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "3.2.1",
+      "name": "On Focus",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.2.2",
+      "name": "On Input",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.2.3",
+      "name": "Consistent Navigation",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.2.4",
+      "name": "Consistent Identification",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.3.1",
+      "name": "Error Identification",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.3.2",
+      "name": "Labels or Instructions",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "clean",
+      "rules": [],
+      "automatedRules": 1
+    },
+    {
+      "id": "3.3.3",
+      "name": "Error Suggestion",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "3.3.4",
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "4.1.1",
+      "name": "Parsing",
+      "level": "A",
+      "principle": "Robust",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    },
+    {
+      "id": "4.1.2",
+      "name": "Name, Role, Value",
+      "level": "A",
+      "principle": "Robust",
+      "status": "fail",
+      "rules": [
+        "aria-allowed-attr",
+        "button-name",
+        "aria-prohibited-attr"
+      ],
+      "automatedRules": 29
+    },
+    {
+      "id": "4.1.3",
+      "name": "Status Messages",
+      "level": "AA",
+      "principle": "Robust",
+      "status": "manual",
+      "rules": [],
+      "automatedRules": 0
+    }
+  ],
+  "violations": [
+    {
+      "rule": "meta-refresh",
+      "type": "violation",
+      "impact": "critical",
+      "help": "Delayed refresh under 20 hours must not be used",
+      "description": "Ensure <meta http-equiv=\"refresh\"> is not used for delayed refresh",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-refresh?application=playwright",
+      "scs": [
+        "2.2.1"
+      ],
+      "pages": [
+        {
+          "url": "https://www.miamidade.gov/global/311/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/webcasting/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/calendar/global.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/page-translation.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/login.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/self-service.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/logout.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/online-services.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/jobs/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/transportation/transit-pass.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/water/my-account.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/news-index.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/mobile-applications.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/prindex.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/legal-ad-index.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/social-media.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory-elected.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/mayor/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/constitutional-offices.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory-departments.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory-offices.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory-boards.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/agency-directory-trusts.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/transparency/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/navigation/audit-index.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/management/budget/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/webcasting/virtual-meeting.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/govaction/home.asp",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/benefits/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/fair-employment/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/labor-relations/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/humanresources/training/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/initiative/weather-ready/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/initiatives/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1784127710112912",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1735940515682471",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1796766543179478",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district01/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district02/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district03/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district04/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district05/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district06/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district07/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district08/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district09/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district10/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district11/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district12/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/government/commission/district13/home.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/disclaimer/privacy-and-security.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/disclaimer/ada-notice.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/disclaimer/disclaimer.page",
+          "nodes": 1
+        },
+        {
+          "url": "https://www.miamidade.gov/global/disclaimer/about-miami-dade-county.page",
+          "nodes": 1
+        }
+      ],
+      "nodeTotal": 74,
+      "nodes": [
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/311/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/webcasting/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/calendar/global.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/page-translation.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/login.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/self-service.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/logout.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/online-services.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/humanresources/jobs/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/transportation/transit-pass.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/water/my-account.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/news-index.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/mobile-applications.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/prindex.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/legal-ad-index.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/social-media.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory-elected.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/government/mayor/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/government/commission/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/constitutional-offices.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory-departments.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory-offices.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory-boards.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/agency-directory-trusts.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/government/transparency/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/navigation/audit-index.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/management/budget/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/webcasting/virtual-meeting.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/govaction/home.asp"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/publicrecords/search.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/humanresources/benefits/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/humanresources/fair-employment/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/humanresources/labor-relations/home.page"
+        },
+        {
+          "selector": "meta[http-equiv=\"refresh\"]",
+          "html": "<meta http-equiv=\"refresh\" content=\"360\">",
+          "summary": "Fix any of the following:\n  <meta> tag forces timed refresh of page (less than 20 hours)",
+          "page": "https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page"
+        }
+      ]
+    },
+    {
+      "rule": "aria-allowed-attr",
+      "type": "violation",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "scs": [
+        "4.1.2"
+      ],
+      "pages": [
+        {
+          "url": "https://www.miamidade.gov/global/home.page",
+          "nodes": 3
+        }
+      ],
+      "nodeTotal": 3,
+      "nodes": [
+        {
+          "selector": ".content__item:nth-child(1) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoVideoTitle",
+          "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=JV9T3PuzJIM\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">#OurCounty News – Miami Selected as Host City for 2028 NBA All-Star Weekend</span></a>",
+          "summary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-level=\"2\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(2) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoVideoTitle",
+          "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=S_IB7xreisE\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">#OurCounty News - Miami-Dade Cuts Ribbon On Historic South Dade Transit Operations Center</span></a>",
+          "summary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-level=\"2\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(3) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoVideoTitle",
+          "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=A_wayFdHOjo\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">#OurCounty News – North Dade Regional Library Renamed After Congresswoman Frederica Wilson</span></a>",
+          "summary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-level=\"2\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        }
+      ]
+    },
+    {
+      "rule": "button-name",
+      "type": "violation",
+      "impact": "critical",
+      "help": "Buttons must have discernible text",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+      "scs": [
+        "4.1.2"
+      ],
+      "pages": [
+        {
+          "url": "https://www.miamidade.gov/global/home.page",
+          "nodes": 3
+        }
+      ],
+      "nodeTotal": 3,
+      "nodes": [
+        {
+          "selector": ".content__item:nth-child(1) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoChannelAvatar",
+          "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"background-color: transparent;\"></button>",
+          "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(2) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoChannelAvatar",
+          "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"background-color: transparent;\"></button>",
+          "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(3) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] .ytmVideoInfoChannelAvatar",
+          "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"background-color: transparent;\"></button>",
+          "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "page": "https://www.miamidade.gov/global/home.page"
+        }
+      ]
+    },
+    {
+      "rule": "aria-prohibited-attr",
+      "type": "violation",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "scs": [
+        "4.1.2"
+      ],
+      "pages": [
+        {
+          "url": "https://www.miamidade.gov/global/home.page",
+          "nodes": 3
+        }
+      ],
+      "nodeTotal": 3,
+      "nodes": [
+        {
+          "selector": ".content__item:nth-child(1) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] #movie_player",
+          "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js\" aria-label=\"YouTube Video Player\">",
+          "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute.",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(2) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] #movie_player",
+          "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js\" aria-label=\"YouTube Video Player\">",
+          "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute.",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content__item:nth-child(3) > .content__item__description > .content__item__youtube.video-container > .content__item__video[allowfullscreen=\"allowfullscreen\"] #movie_player",
+          "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/player_embed_tcl.vflset/en_GB/base.js\" aria-label=\"YouTube Video Player\">",
+          "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute.",
+          "page": "https://www.miamidade.gov/global/home.page"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "rule": "color-contrast",
+      "type": "incomplete",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "scs": [
+        "1.4.3"
+      ],
+      "pages": [
+        {
+          "url": "https://www.miamidade.gov/global/home.page",
+          "nodes": 2
+        }
+      ],
+      "nodeTotal": 2,
+      "nodes": [
+        {
+          "selector": ".content > .sub-titles",
+          "html": "<h2 class=\"sub-titles\">Report a Problem</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "page": "https://www.miamidade.gov/global/home.page"
+        },
+        {
+          "selector": ".content > p",
+          "html": "<p>Submit a service request to the 311 Contact Center for a simple and convenient way to report a problem, request a service or check the status of a previously submitted service request. You can schedule a bulky waste pickup, report a pothole, request a mosquito inspection and much more.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "page": "https://www.miamidade.gov/global/home.page"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": 1,
+      "url": "https://www.miamidade.gov/global/home.page",
+      "title": "Miami-Dade County",
+      "status": 200,
+      "depth": 0,
+      "error": null,
+      "counts": {
+        "critical": 6,
+        "serious": 3,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 2,
+      "url": "https://www.miamidade.gov/global/311/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 4,
+      "url": "https://www.miamidade.gov/global/calendar/global.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 76,
+      "url": "https://www.miamidade.gov/global/disclaimer/about-miami-dade-county.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 74,
+      "url": "https://www.miamidade.gov/global/disclaimer/ada-notice.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 75,
+      "url": "https://www.miamidade.gov/global/disclaimer/disclaimer.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 73,
+      "url": "https://www.miamidade.gov/global/disclaimer/privacy-and-security.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 60,
+      "url": "https://www.miamidade.gov/global/government/commission/district01/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 61,
+      "url": "https://www.miamidade.gov/global/government/commission/district02/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 62,
+      "url": "https://www.miamidade.gov/global/government/commission/district03/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 63,
+      "url": "https://www.miamidade.gov/global/government/commission/district04/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 64,
+      "url": "https://www.miamidade.gov/global/government/commission/district05/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 65,
+      "url": "https://www.miamidade.gov/global/government/commission/district06/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 66,
+      "url": "https://www.miamidade.gov/global/government/commission/district07/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 67,
+      "url": "https://www.miamidade.gov/global/government/commission/district08/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 68,
+      "url": "https://www.miamidade.gov/global/government/commission/district09/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 69,
+      "url": "https://www.miamidade.gov/global/government/commission/district10/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 70,
+      "url": "https://www.miamidade.gov/global/government/commission/district11/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 71,
+      "url": "https://www.miamidade.gov/global/government/commission/district12/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 72,
+      "url": "https://www.miamidade.gov/global/government/commission/district13/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 35,
+      "url": "https://www.miamidade.gov/global/government/commission/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 34,
+      "url": "https://www.miamidade.gov/global/government/mayor/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 42,
+      "url": "https://www.miamidade.gov/global/government/transparency/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 48,
+      "url": "https://www.miamidade.gov/global/humanresources/benefits/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 51,
+      "url": "https://www.miamidade.gov/global/humanresources/benefits/pay-compensation.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 49,
+      "url": "https://www.miamidade.gov/global/humanresources/fair-employment/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 23,
+      "url": "https://www.miamidade.gov/global/humanresources/jobs/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 50,
+      "url": "https://www.miamidade.gov/global/humanresources/labor-relations/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 52,
+      "url": "https://www.miamidade.gov/global/humanresources/training/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 54,
+      "url": "https://www.miamidade.gov/global/initiatives/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 6,
+      "url": "https://www.miamidade.gov/global/login.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 8,
+      "url": "https://www.miamidade.gov/global/logout.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 44,
+      "url": "https://www.miamidade.gov/global/management/budget/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 29,
+      "url": "https://www.miamidade.gov/global/mobile-applications.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 40,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory-boards.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 38,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory-departments.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 33,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory-elected.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 39,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory-offices.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 41,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory-trusts.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 37,
+      "url": "https://www.miamidade.gov/global/navigation/agency-directory.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 43,
+      "url": "https://www.miamidade.gov/global/navigation/audit-index.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 36,
+      "url": "https://www.miamidade.gov/global/navigation/constitutional-offices.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 31,
+      "url": "https://www.miamidade.gov/global/navigation/legal-ad-index.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 27,
+      "url": "https://www.miamidade.gov/global/navigation/news-index.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 21,
+      "url": "https://www.miamidade.gov/global/navigation/online-services.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 30,
+      "url": "https://www.miamidade.gov/global/navigation/prindex.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 9,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 10,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=animals-pets",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 11,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=building-development",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 12,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=business-industry",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 13,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=courts-records",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 14,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=environment-resilience",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 15,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=home-property",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 16,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=housing-social-services",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 17,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=jobs-employment",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 18,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=public-safety",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 19,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=recreation-culture",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 20,
+      "url": "https://www.miamidade.gov/global/navigation/service-index.page?INTERESTCATEGORY=travel-transportation",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 57,
+      "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 58,
+      "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1735940515682471",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 56,
+      "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1784127710112912",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 59,
+      "url": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1796766543179478",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 5,
+      "url": "https://www.miamidade.gov/global/page-translation.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 47,
+      "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 55,
+      "url": "https://www.miamidade.gov/global/rss-news.page",
+      "title": null,
+      "status": 200,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 7,
+      "url": "https://www.miamidade.gov/global/self-service.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 22,
+      "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser148069212998189",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 24,
+      "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 28,
+      "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1501010041747308",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 32,
+      "url": "https://www.miamidade.gov/global/social-media.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 25,
+      "url": "https://www.miamidade.gov/global/transportation/transit-pass.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 26,
+      "url": "https://www.miamidade.gov/global/water/my-account.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 3,
+      "url": "https://www.miamidade.gov/global/webcasting/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 45,
+      "url": "https://www.miamidade.gov/global/webcasting/virtual-meeting.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 46,
+      "url": "https://www.miamidade.gov/govaction/home.asp",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    },
+    {
+      "id": 53,
+      "url": "https://www.miamidade.gov/initiative/weather-ready/home.page",
+      "title": "Just a moment...",
+      "status": 403,
+      "depth": 1,
+      "error": null,
+      "counts": {
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      }
+    }
+  ],
+  "documents": [],
+  "nodeLimit": 50
+}

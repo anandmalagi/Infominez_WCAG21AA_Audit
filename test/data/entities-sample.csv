@@ -1,0 +1,4 @@
+name,website,entity_type,state,population,contact_email
+"City of Fixtureville, TX",http://127.0.0.1:4321/,city,TX,52000,clerk@example.gov
+Example County,http://127.0.0.1:4321/,county,TX,140000,it@example.gov
+Tiny Town,http://127.0.0.1:4321/,city,TX,4000,

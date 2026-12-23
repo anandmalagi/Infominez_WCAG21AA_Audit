@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Infominez Website accessibility audit</title>
+<style>
+  :root { --ink:#1d1b16; --paper:#fbfaf6; --rule:#d9d4c7; --accent:#1f4f8a; --warn:#7a6a00; --bad:#8a1c10; --ok:#2d6a3e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 16px/1.5 system-ui, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--paper); }
+  main { max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.7rem; margin: 0 0 .3rem; }
+  .lead { color:#4a463d; margin: 0 0 1.6rem; }
+  form { border:1px solid var(--rule); background:#fff; padding:1.2rem 1.3rem; border-radius:6px; }
+  label { display:block; font-weight:600; margin: .2rem 0 .35rem; }
+  .hint { display:block; font-weight:400; color:#4a463d; font-size:.9rem; margin-bottom:.4rem; }
+  input[type=text], input[type=url], input[type=number] {
+    width:100%; font: inherit; padding:.6rem .7rem; border:2px solid #6b6659; border-radius:4px; background:#fff; color:var(--ink); }
+  .row { margin-bottom: 1rem; }
+  .actions { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
+  button { font: inherit; font-weight:700; padding:.7rem 1.3rem; border:0; border-radius:4px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { background:#7b8798; cursor:wait; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline:3px solid #f2a900; outline-offset:2px; }
+  .error { color:var(--bad); font-weight:600; margin-top:.8rem; }
+  #status { margin-top:1rem; min-height:1.5rem; font-weight:600; }
+  #log { font: .88rem/1.45 ui-monospace, Menlo, Consolas, monospace; color:#4a463d; max-height:12rem; overflow:auto; margin:.4rem 0 0; padding:.6rem; background:#f4f1e6; border-radius:4px; white-space:pre-wrap; }
+  #log:empty { display:none; }
+  section.results { margin-top:1.6rem; }
+  section.results h2 { font-size:1.2rem; margin:0 0 .5rem; }
+  section.results ul { padding-left:1.2rem; } section.results li { margin:.35rem 0; }
+  .note { font-size:.9rem; color:#4a463d; border-left:4px solid var(--warn); background:#f4f1e6; padding:.6rem .9rem; margin-top:1.4rem; }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Infominez Website accessibility audit</h1>
+  <p class="lead">Enter a website address and run the audit. The tool scans the pages and linked PDF and Office documents against WCAG 2.1 Level A and AA, and writes reports you can open in a browser.</p>
+
+  <form id="audit-form" novalidate>
+    <div class="row">
+      <label for="url">Website address (URL)</label>
+      <span class="hint" id="url-hint">Start with https://. Only the site you enter is scanned.</span>
+      <input type="url" id="url" name="url" inputmode="url" autocomplete="url" placeholder="https://www.example.gov" aria-describedby="url-hint url-error" required>
+      <div id="url-error" class="error" hidden></div>
+    </div>
+    <div class="row">
+      <label for="org">Organization name <span class="hint" style="display:inline">(optional, printed on reports)</span></label>
+      <input type="text" id="org" name="org" placeholder="County of Example" autocomplete="organization">
+    </div>
+    <div class="row">
+      <label for="pages">Pages to scan</label>
+      <span class="hint" id="pages-hint">Between 1 and 100. Default 25.</span>
+      <input type="number" id="pages" name="pages" min="1" max="100" value="25" aria-describedby="pages-hint" style="max-width:9rem">
+    </div>
+    <div class="actions">
+      <button type="submit" id="run">Run Sample Audit</button>
+      <span class="hint" style="display:inline;margin:0">Scans up to the page limit above. A sample is not a full audit of the site.</span>
+    </div>
+  </form>
+
+  <div id="status" role="status" aria-live="polite"></div>
+  <pre id="log" aria-label="Scan progress log"></pre>
+
+  <section class="results" id="results" aria-labelledby="results-h" hidden>
+    <h2 id="results-h">Reports</h2>
+    <ul id="report-list"></ul>
+    <p class="note"><strong>The audit is not complete yet.</strong> The scan is automated. Open the audit status report and complete the manual checks and sign-off before you describe this as a finished audit.</p>
+  </section>
+</main>
+
+<script>
+(function () {
+  var form = document.getElementById('audit-form');
+  var urlInput = document.getElementById('url');
+  var urlError = document.getElementById('url-error');
+  var runBtn = document.getElementById('run');
+  var status = document.getElementById('status');
+  var logEl = document.getElementById('log');
+  var results = document.getElementById('results');
+  var reportList = document.getElementById('report-list');
+  var timer = null;
+
+  function validUrl(v) {
+    try { var u = new URL(v); return (u.protocol === 'http:' || u.protocol === 'https:') && !!u.hostname; } catch (e) { return false; }
+  }
+  function showError(msg) { urlError.textContent = msg; urlError.hidden = false; urlInput.setAttribute('aria-invalid', 'true'); urlInput.focus(); }
+  function clearError() { urlError.textContent = ''; urlError.hidden = true; urlInput.removeAttribute('aria-invalid'); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = urlInput.value.trim();
+    if (!validUrl(v)) { showError('Enter a full web address that starts with https:// (for example https://www.example.gov).'); return; }
+    clearError();
+    var pages = parseInt(document.getElementById('pages').value, 10);
+    if (!(pages >= 1 && pages <= 100)) { pages = 25; }
+    runBtn.disabled = true; results.hidden = true; reportList.innerHTML = ''; logEl.textContent = '';
+    status.textContent = 'Starting sample audit…';
+    fetch('/api/audit', { method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ url: v, org: document.getElementById('org').value.trim(), maxPages: pages }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok) { throw new Error(res.body.error || 'The audit could not start.'); }
+        status.textContent = 'Audit running. This can take several minutes for a large site.';
+        poll(res.body.jobId);
+      })
+      .catch(function (err) { status.textContent = err.message; runBtn.disabled = false; });
+  });
+
+  function poll(id) {
+    clearInterval(timer);
+    timer = setInterval(function () {
+      fetch('/api/jobs/' + encodeURIComponent(id)).then(function (r) { return r.json(); }).then(function (job) {
+        logEl.textContent = (job.log || []).slice(-40).join('\n');
+        logEl.scrollTop = logEl.scrollHeight;
+        if (job.state === 'completed') {
+          clearInterval(timer); runBtn.disabled = false;
+          status.textContent = (job.warnings && job.warnings.length) ? 'Sample audit finished with a warning: ' + job.warnings.join(' ') : 'Sample audit finished. Reports are ready below.';
+          showReports(job.reports || []);
+        } else if (job.state === 'failed') {
+          clearInterval(timer); runBtn.disabled = false;
+          status.textContent = 'The audit stopped with an error: ' + (job.error || 'unknown error');
+        } else {
+          status.textContent = job.state === 'queued' ? 'Waiting for another audit to finish…' : 'Audit running…';
+        }
+      }).catch(function () { clearInterval(timer); runBtn.disabled = false; status.textContent = 'Lost contact with the audit tool. Check that it is still running.'; });
+    }, 2000);
+  }
+
+  function showReports(list) {
+    reportList.innerHTML = '';
+    list.forEach(function (r) {
+      var li = document.createElement('li');
+      var a = document.createElement('a'); a.href = r.href; a.textContent = r.label; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      var d = document.createElement('span'); d.textContent = ' - ' + r.help; li.appendChild(d);
+      reportList.appendChild(li);
+    });
+    results.hidden = false;
+    document.getElementById('results-h').setAttribute('tabindex', '-1');
+    document.getElementById('results-h').focus();
+  }
+})();
+</script>
+</body>
+</html>
